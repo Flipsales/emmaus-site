@@ -226,7 +226,7 @@
     -webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
     border-bottom:1px solid color-mix(in srgb,var(--border) 60%,transparent)}
   @supports not (background:color-mix(in srgb,#fff 50%,transparent)){nav{background:rgba(251,246,238,.92)}}
-  .navin{display:flex;align-items:center;gap:28px;height:64px}
+  .navin{position:relative;display:flex;align-items:center;gap:28px;height:64px}
   .brand{font-family:var(--serif);font-size:23px;font-weight:600;text-decoration:none;letter-spacing:.01em}
   .navlinks{display:flex;align-items:center;gap:6px;margin-left:auto}
   .navlinks>a,.gmenu>summary{font-size:14px;font-weight:500;color:var(--ink-2);text-decoration:none;padding:8px 10px;border-radius:8px}
@@ -426,14 +426,14 @@
   #go .act{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:14px}
 
   /* Guides menu: a <details> so it works without script; site.js adds
-     outside-click and Escape to close. */
-  .gmenu{position:relative}
+     outside-click and Escape to close. The panel is placed against .navin,
+     not the button, so it always stays inside the page gutters. */
   .gmenu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;user-select:none}
   .gmenu>summary::-webkit-details-marker{display:none}
   .gmenu>summary::after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;
     transform:translateY(-2px) rotate(45deg);transition:transform .18s ease}
   .gmenu[open]>summary::after{transform:translateY(2px) rotate(225deg)}
-  .gpanel{position:absolute;top:calc(100% + 14px);right:-150px;width:max-content;max-width:calc(100vw - 48px);
+  .gpanel{position:absolute;top:100%;right:var(--gutter);width:max-content;max-width:calc(100% - 2*var(--gutter));
     background:var(--surface);border:1px solid var(--border);border-radius:20px;box-shadow:var(--elev-big);
     padding:26px 28px 0;display:grid;grid-template-columns:repeat(3,auto);gap:6px 36px;overflow:hidden}
   .gpanel h3{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--amber-text);margin:0 0 6px}
@@ -474,12 +474,12 @@
 
   @media (max-width:1040px){
     .fgrid{grid-template-columns:1fr 1fr;gap:36px 32px}
-    .gpanel{right:-110px}
   }
+  /* Three columns are a touch wider than the smallest desktop windows: let links wrap. */
+  @media (min-width:981px) and (max-width:1040px){.gpanel li a{text-wrap:wrap}}
   @media (max-width:980px){
     .navlinks>a{display:none}
     .navin{gap:12px}
-    .gmenu{position:static}
     .gpanel{position:fixed;top:64px;left:12px;right:12px;width:auto;max-height:calc(100vh - 84px);overflow:auto;
       grid-template-columns:1fr 1fr;padding:22px 22px 0}
     .gpanel .gall{margin:4px -22px 0;padding:14px 22px}
