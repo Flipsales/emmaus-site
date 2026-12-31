@@ -1,6 +1,6 @@
 # Emmaus: Walk with God
 
-> Emmaus is a discipleship tool for iPhone, iPad, and Android from Disciple Maker, LLC for walking with God every day. It is not a Bible-reading app: it explains any verse with Scripture-grounded answers, writes a personal morning devotional, builds daily rhythms of prayer, goals, and evening examen, and lets you walk with friends you disciple. It also guides you through the whole Bible one chapter a day with no streaks.
+> Emmaus is a discipleship tool for iPhone, iPad, and Android from Disciple Maker, LLC for walking with God every day. It is more than a Bible-reading app: it explains any verse with Scripture-grounded answers, writes a personal morning devotional, builds daily rhythms of prayer, goals, and evening examen, and lets you walk with friends you disciple. It also guides you through the whole Bible one chapter a day with no streaks.
 
 Tap the orb and speak; Emmaus listens, answers in a calm spoken voice, and points you back to the passage. You can always type instead.
 
@@ -40,4 +40,7 @@ Tap the orb and speak; Emmaus listens, answers in a calm spoken voice, and point
 - [A Proverbs reading plan: one chapter a day for a month](https://getemmaus.app/proverbs-reading-plan/): Read Proverbs in a month: one chapter a day for 31 days. A simple plan with what each part of Proverbs is about, plus how to keep going after day 31.
 - [How long does it take to read the Bible?](https://getemmaus.app/how-long-does-it-take-to-read-the-bible/): How long it takes to read the Bible depends on your pace. The chapter math, a few easy schedules, and a gentle way to start without falling behind.
 - [How to read Bible references: book, chapter and verse](https://getemmaus.app/how-to-read-bible-references/): How to read Bible references like John 3:16 or 1 John 1:9: what the book, chapter and verse mean, how to say them out loud, and how to find the passage.
+- [New Year Bible Reading Plan 2027: 3 Realistic Plans You Can Actually Finish](https://getemmaus.app/new-year-bible-reading-plan-2027/): Start a realistic 2027 Bible reading plan without streaks or guilt. Choose a 15-minute Gospels plan, a 90-day New Testament sprint, or a chronological year — with voice reading and talkback in Emmaus: Walk with God.
+- [A Bible app without streaks or guilt](https://getemmaus.app/no-streaks/): Looking for a Bible app without streaks or guilt? Emmaus: Walk with God lets you read one chapter a day at your own pace, understand Scripture, pray, and pick back up anytime.
+- [How to understand the Bible story](https://getemmaus.app/story-of-the-bible/): The Bible tells one story, from creation to new creation. Here's the big picture in eight movements, so every chapter you read has a place to fit.
 - [Guides for reading the Bible and learning to pray](https://getemmaus.app/guides/): Plain, Scripture-first guides for beginners: where to start reading the Bible, how to understand it, how to pray, and how to keep a daily quiet time.

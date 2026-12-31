@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emmaus Bible App: Daily Scripture, Prayer &amp; Reflection</title>
-<meta name="description" content="A daily discipleship tool for iPhone, iPad, and Android: Scripture, a morning word, prayer, reflection and friends to walk with. Apple trial eligibility applies.">
+<title>Emmaus: Walk with God | Bible App for iPhone &amp; Android</title>
+<meta name="description" content="Emmaus: Walk with God is a daily discipleship app for iPhone, iPad, and Android: understand Scripture, pray, reflect and walk with a friend.">
 <link rel="canonical" href="https://getemmaus.app/">
 <meta name="apple-itunes-app" content="app-id=6788956467">
 <meta property="og:site_name" content="Emmaus">
-<meta property="og:title" content="Emmaus Bible App: Daily Scripture, Prayer &amp; Reflection">
-<meta property="og:description" content="A daily discipleship tool for iPhone, iPad, and Android: Scripture, a morning word, prayer, reflection and friends to walk with. Apple trial eligibility applies.">
+<meta property="og:title" content="Emmaus: Walk with God | Bible App for iPhone &amp; Android">
+<meta property="og:description" content="Emmaus: Walk with God is a daily discipleship app for iPhone, iPad, and Android: understand Scripture, pray, reflect and walk with a friend.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getemmaus.app/">
 <meta property="og:image" content="https://getemmaus.app/media/emmaus-share-card.jpg">
@@ -17,8 +17,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Emmaus: Walk with God">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Emmaus Bible App: Daily Scripture, Prayer &amp; Reflection">
-<meta name="twitter:description" content="A daily discipleship tool for iPhone, iPad, and Android: Scripture, a morning word, prayer, reflection and friends to walk with. Apple trial eligibility applies.">
+<meta name="twitter:title" content="Emmaus: Walk with God | Bible App for iPhone &amp; Android">
+<meta name="twitter:description" content="Emmaus: Walk with God is a daily discipleship app for iPhone, iPad, and Android: understand Scripture, pray, reflect and walk with a friend.">
 <meta name="twitter:image" content="https://getemmaus.app/media/emmaus-share-card.jpg">
 <meta name="twitter:image:alt" content="Emmaus: Walk with God">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -34,7 +34,8 @@
   "@type": "MobileApplication",
   "@id": "https://getemmaus.app/#app",
   "name": "Emmaus: Walk with God",
-  "alternateName": "Emmaus",
+  "alternateName": ["Emmaus", "Emmaus Bible App", "Emmaus App", "getemmaus.app"],
+  "disambiguatingDescription": "Daily Bible reading, prayer, voice Talkback reflection, and shared reading app by Good Soil Discipleship (getemmaus.app), distinct from Emmaus Worldwide Bible courses.",
   "description": "A daily discipleship tool for walking with God on iPhone, iPad, and Android: ask about any verse, grounded in Scripture, a personal morning devotional, daily rhythms of prayer and evening examen, goals, Scripture memory, walking partners for discipleship, an audio Bible, and the whole Bible one chapter a day with no streaks.",
   "operatingSystem": "iOS, Android",
   "applicationCategory": "LifestyleApplication",
@@ -61,6 +62,11 @@
   },
   "author": {
    "@id": "https://getemmaus.app/#org"
+  },
+  "creator": {
+   "@type": "Organization",
+   "name": "Good Soil Discipleship",
+   "url": "https://goodsoildiscipleship.com/"
   }
  },
  {
@@ -115,10 +121,26 @@
  "mainEntity": [
   {
    "@type": "Question",
+   "name": "What is Emmaus: Walk with God?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Emmaus: Walk with God is a daily discipleship app for iPhone, iPad, and Android, published by Disciple Maker, LLC. It includes the whole Bible, read one chapter a day starting with Proverbs, and helps you understand each passage, pray, reflect and walk with a friend. The name comes from Luke 24, where the risen Jesus opened the Scriptures to two friends on the road to Emmaus."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "Is Emmaus a Bible app?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Not exactly. Emmaus includes the whole Bible — Berean Standard, King James, and American Standard, with audio — but it’s built for what happens around your reading: understanding a passage, a morning word written for your life, daily rhythms of prayer and reflection, and walking with others. Many people keep the Bible app they love and use Emmaus alongside it."
+    "text": "Yes, with a difference. Emmaus includes the whole Bible — Berean Standard, King James, and American Standard, with audio — but it’s built for what happens around your reading: understanding a passage, a morning word written for your life, daily rhythms of prayer and reflection, and walking with others. Many people keep the Bible app they love and use Emmaus alongside it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is Emmaus (getemmaus.app) the same as Emmaus Worldwide Bible courses?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Emmaus at getemmaus.app is the daily Bible, prayer, and reflection app created by Good Soil Discipleship and published by Disciple Maker, LLC for iPhone, iPad, and Android. Emmaus Worldwide is a separate organization that offers Bible courses in print and through the Emmaus Bible & Courses app."
    }
   },
   {
@@ -290,6 +312,14 @@
   .points li{list-style:none;display:flex;gap:12px;font-size:16px;color:var(--ink-2);max-width:52ch}
   .points li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;
     background:var(--amber);margin-top:10px}
+
+  /* ---------- quick overview ---------- */
+  .hero .eyebrow{margin-bottom:14px}
+  #overview{padding:48px 0 0}
+  #overview h2{font-size:24px}
+  .facts{margin-top:16px;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1.25fr 2fr;gap:18px 36px}
+  .facts li{border-top:1.5px solid var(--border-strong);padding-top:12px;font-size:16px;line-height:1.5;color:var(--ink-2)}
+  .facts b{display:block;font-size:14px;font-weight:600;color:var(--amber-text)}
 
   /* ---------- problem ---------- */
   #problem{padding:88px 0 40px}
@@ -488,6 +518,8 @@
     .split.flip>.copy{order:1}
     .split.flip>.art{order:2}
     #problem .griefs{grid-template-columns:1fr}
+    #overview{padding:40px 0 0}
+    .facts{grid-template-columns:1fr}
     .vows{grid-template-columns:1fr 1fr}
     #pricing .card{grid-template-columns:1fr}
     section{padding:76px 0}
@@ -548,6 +580,8 @@
             <li><a href="/where-to-start-reading-the-bible/">Where to start reading the Bible</a></li>
             <li><a href="/how-to-read-the-bible-for-beginners/">How to read the Bible for beginners</a></li>
             <li><a href="/bible-reading-plan/">Bible reading plan for beginners</a></li>
+            <li><a href="/new-year-bible-reading-plan-2027/">New Year Bible reading plan 2027</a></li>
+            <li><a href="/no-streaks/">A Bible app without streaks or guilt</a></li>
             <li><a href="/proverbs-reading-plan/">Proverbs reading plan</a></li>
             <li><a href="/how-long-does-it-take-to-read-the-bible/">How long it takes to read the Bible</a></li>
             <li><a href="/advent-bible-reading-plan/">Advent Bible reading plan 2026</a></li>
@@ -557,6 +591,7 @@
           <h3>Understand what you read</h3>
           <ul>
             <li><a href="/how-to-read-the-bible-and-understand-it/">How to read the Bible and understand it better</a></li>
+            <li><a href="/story-of-the-bible/">The story of the Bible</a></li>
             <li><a href="/how-to-read-bible-references/">How to read Bible references</a></li>
             <li><a href="/bible-app-to-understand-scripture/">A Bible app that helps you understand Scripture</a></li>
             <li><a href="/how-to-study-the-bible-for-beginners/">How to study the Bible</a></li>
@@ -593,8 +628,9 @@
 <header>
   <div class="wrap hero">
     <div>
+      <p class="eyebrow">Emmaus Bible App &mdash; Daily Scripture, Prayer &amp; Reflection</p>
       <h1><span class="l1">Don&rsquo;t just read God&rsquo;s Word.</span> <span class="quiet l2">Understand it. Live it. Walk it out.</span></h1>
-      <p class="sub">Emmaus is a daily discipleship tool for iPhone, iPad, and Android. It is for people who want to understand Scripture and build daily rhythms of prayer and reflection.</p>
+      <p class="sub">Emmaus: Walk with God is the daily Bible app from Good Soil Discipleship (getemmaus.app) &mdash; built for iPhone, iPad, and Android to help you read Scripture, talk through what it means aloud with Talkback, pray, and walk with friends. It is for people who want to understand Scripture and build daily rhythms of prayer and reflection.</p>
       <p>Ask about any verse in plain language and be pointed back to the passage. With <a href="#talkback">talkback</a>, you can speak and hear Emmaus answer aloud.</p>
       <div class="ctas">
         <a class="btn" href="https://apps.apple.com/app/id6788956467">See plans and trial</a>
@@ -611,6 +647,17 @@
 </header>
 
 <main id="main">
+
+<section id="overview" aria-labelledby="overview-h">
+  <div class="wrap">
+    <h2 id="overview-h">Quick overview, 2027</h2>
+    <ul class="facts">
+      <li><b>Platforms</b> iPhone, iPad &amp; Android</li>
+      <li><b>Built by</b> Good Soil Discipleship, published by Disciple Maker, LLC</li>
+      <li><b>Best for</b> Daily chapter-by-chapter Bible reading, voice Talkback reflection, and walking with friends &mdash; no streaks or guilt</li>
+    </ul>
+  </div>
+</section>
 
 <section id="problem" aria-labelledby="problem-h">
   <div class="wrap">
@@ -787,7 +834,9 @@
   <div class="wrap">
     <h2 id="faq-h">Questions people ask.</h2>
     <div class="list">
-      <details><summary>Is Emmaus a Bible app?</summary><p>Not exactly. Emmaus includes the whole Bible &mdash; Berean Standard, King James, and American Standard, with audio &mdash; but it&rsquo;s built for what happens around your reading: understanding a passage, a morning word written for your life, daily rhythms of prayer and reflection, and walking with others. Many people keep the Bible app they love and use Emmaus alongside it.</p></details>
+      <details><summary>What is Emmaus: Walk with God?</summary><p>Emmaus: Walk with God is a daily discipleship app for iPhone, iPad, and Android, published by Disciple Maker, LLC. It includes the whole Bible, read one chapter a day starting with Proverbs, and helps you understand each passage, pray, reflect and walk with a friend. The name comes from Luke 24, where the risen Jesus opened the Scriptures to two friends on the road to Emmaus.</p></details>
+      <details><summary>Is Emmaus a Bible app?</summary><p>Yes, with a difference. Emmaus includes the whole Bible &mdash; Berean Standard, King James, and American Standard, with audio &mdash; but it&rsquo;s built for what happens around your reading: understanding a passage, a morning word written for your life, daily rhythms of prayer and reflection, and walking with others. Many people keep the Bible app they love and use Emmaus alongside it.</p></details>
+      <details><summary>Is Emmaus (getemmaus.app) the same as Emmaus Worldwide Bible courses?</summary><p>No. Emmaus at getemmaus.app is the daily Bible, prayer, and reflection app created by Good Soil Discipleship and published by Disciple Maker, LLC for iPhone, iPad, and Android. Emmaus Worldwide is a separate organization that offers Bible courses in print and through the Emmaus Bible &amp; Courses app.</p></details>
       <details><summary>Does it replace my Bible, my church, or the Holy Spirit?</summary><p>No. Emmaus is a tool. The Bible is the source, and the Holy Spirit is the teacher. Emmaus points you back to Scripture, to prayer, and to your local church &mdash; never away from them.</p></details>
       <details><summary>How should I treat what Emmaus says?</summary><p>Emmaus is a discipleship tool for understanding Scripture. It is meant to point you to the passage, not to replace your Bible, your church, or the Holy Spirit. Interpretations differ across traditions, so read the text for yourself and test what you learn.</p></details>
       <details><summary>Can I talk to Emmaus out loud?</summary><p>Yes. Tap the orb and speak. Emmaus listens, replies in a calm spoken voice, and points you back to the passage. You can always type instead; the microphone is only requested when you start a voice conversation. Spoken replies are part of the subscription.</p></details>
@@ -869,6 +918,8 @@
         <li><a href="/where-to-start-reading-the-bible/">Where to start reading the Bible</a></li>
         <li><a href="/how-to-read-the-bible-for-beginners/">How to read the Bible for beginners</a></li>
         <li><a href="/bible-reading-plan/">Bible reading plan for beginners</a></li>
+        <li><a href="/new-year-bible-reading-plan-2027/">New Year Bible reading plan 2027</a></li>
+        <li><a href="/no-streaks/">A Bible app without streaks or guilt</a></li>
         <li><a href="/proverbs-reading-plan/">Proverbs reading plan</a></li>
         <li><a href="/how-long-does-it-take-to-read-the-bible/">How long it takes to read the Bible</a></li>
         <li><a href="/advent-bible-reading-plan/">Advent Bible reading plan 2026</a></li>
@@ -876,6 +927,7 @@
       <h2>Understand what you read</h2>
       <ul>
         <li><a href="/how-to-read-the-bible-and-understand-it/">How to read the Bible and understand it better</a></li>
+        <li><a href="/story-of-the-bible/">The story of the Bible</a></li>
         <li><a href="/how-to-read-bible-references/">How to read Bible references</a></li>
         <li><a href="/bible-app-to-understand-scripture/">A Bible app that helps you understand Scripture</a></li>
         <li><a href="/how-to-study-the-bible-for-beginners/">How to study the Bible</a></li>
